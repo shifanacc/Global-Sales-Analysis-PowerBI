@@ -45,8 +45,3 @@ The following data cleaning steps were performed:
 * Power BI
 * Microsoft Excel (Data Source)
   
-Video Explanation link :
-https://drive.google.com/file/d/1b9jgcJFrmHfHOVXSebujfUDpDjRVTm0X/view?usp=sharing
-
-
-
